@@ -1,0 +1,96 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  background-color: var(--panel-gray);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem 0;
+  color: var(--primary-blue);
+}
+
+.card p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--accent-gold);
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  display: inline-block;
+}
+
+.button:hover {
+  background-color: #152a4a;
+}
+
+.feed, .events {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.feed h2, .events h2 {
+  margin-top: 0;
+  color: var(--primary-blue);
+}
+
+.feed ul, .events ul {
+  list-style: none;
+  padding: 0;
+}
+
+.feed li, .events li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.feed li:last-child, .events li:last-child {
+  border-bottom: none;
+}
+
+h1 {
+  color: var(--primary-blue);
+  margin-bottom: 2rem;
+}

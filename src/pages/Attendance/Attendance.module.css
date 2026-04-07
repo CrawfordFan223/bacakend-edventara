@@ -1,0 +1,155 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  background-color: var(--panel-gray);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content h1 {
+  color: var(--primary-blue);
+  margin-bottom: 2rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--primary-blue);
+}
+
+.section select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.uploadZone {
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  transition: border-color 0.2s;
+}
+
+.uploadZone:hover {
+  border-color: var(--primary-blue);
+}
+
+.uploadLabel {
+  cursor: pointer;
+  display: block;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.uploadLabel p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.processButton {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: background-color 0.2s;
+}
+
+.processButton:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.processButton:hover:not(:disabled) {
+  background-color: #152a4a;
+}
+
+.results {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.results h2 {
+  color: var(--primary-blue);
+  margin-top: 0;
+}
+
+.matched h3,
+.unmatched h3 {
+  color: var(--primary-blue);
+}
+
+.matched {
+  margin-bottom: 2rem;
+}
+
+.matched li {
+  color: green;
+  list-style: none;
+  padding: 0.5rem 0;
+}
+
+.unmatched li {
+  color: #856404;
+  list-style: none;
+  padding: 0.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.searchButton {
+  padding: 0.25rem 0.5rem;
+  background-color: var(--accent-gold);
+  color: var(--primary-blue);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.confirmButton {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.confirmButton:hover {
+  background-color: #152a4a;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+  margin-top: 2rem;
+}
