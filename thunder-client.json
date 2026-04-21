@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "Edventara AI Testing",
+    "description": "Test requests for the AI conflict-check endpoint"
+  },
+  "requests": [
+    {
+      "name": "Test 1: Normal Budget Event",
+      "method": "POST",
+      "url": "http://localhost:3001/api/ai/conflict-check",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "event_name": "Spring Dance",
+        "event_type": "Social",
+        "event_date": "2025-04-15",
+        "start_time": "18:00",
+        "end_time": "22:00",
+        "budget": 950,
+        "target_demographic": "High School Students",
+        "school_id": 1
+      }
+    },
+    {
+      "name": "Test 2: High Budget Event (Should get NOTICE)",
+      "method": "POST",
+      "url": "http://localhost:3001/api/ai/conflict-check",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "event_name": "Annual Awards Ceremony",
+        "event_type": "Ceremony",
+        "event_date": "2025-05-20",
+        "start_time": "14:00",
+        "end_time": "16:30",
+        "budget": 2500,
+        "target_demographic": "All Students & Staff",
+        "school_id": 1
+      }
+    },
+    {
+      "name": "Test 3: Low Budget Event (Should get WARNING)",
+      "method": "POST",
+      "url": "http://localhost:3001/api/ai/conflict-check",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "event_name": "Club Fair",
+        "event_type": "Fair",
+        "event_date": "2025-03-25",
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "budget": 300,
+        "target_demographic": "All Students",
+        "school_id": 2
+      }
+    },
+    {
+      "name": "Health Check",
+      "method": "GET",
+      "url": "http://localhost:3001/api/health",
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    }
+  ]
+}

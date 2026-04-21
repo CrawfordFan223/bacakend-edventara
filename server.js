@@ -7,14 +7,14 @@ import aiRoutes from './routes/ai.js';
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3333;
 
 // Middleware
 app.use(cors());
 app.use(express.json());
 
 // Database connection
-let db;
+let db = null;
 try {
   db = await mysql.createConnection({
     host: process.env.DB_HOST || 'localhost',
@@ -22,10 +22,10 @@ try {
     password: process.env.DB_PASSWORD || '',
     database: process.env.DB_NAME || 'edventara',
   });
-  console.log('Connected to database');
+  console.log('✓ Connected to database');
 } catch (error) {
-  console.error('Database connection failed:', error);
-  process.exit(1);
+  console.warn('⚠ Database connection failed. Running in mock mode for testing.');
+  console.warn('Error:', error.message);
 }
 
 // Make db available in routes
